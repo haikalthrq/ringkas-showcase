@@ -8,6 +8,20 @@
 
 ---
 
+## Live Product Preview
+
+<p align="center">
+  <img src="assets/ringkas-landing.png" alt="RINGKAS live landing page showing verified BPS answer preview and PDF page citation (Halaman 97 Tabel 45)" width="100%">
+</p>
+<p align="center"><sub><strong>Landing & Citation Inspector</strong> (<a href="https://ringkasdata.com">ringkasdata.com</a>) — Interactive preview with <em>Jawaban dengan bukti</em> vs. <em>Saat data tidak tersedia</em> (abstention) toggle and exact PDF table/page trace.</sub></p>
+
+<p align="center">
+  <img src="assets/ringkas-verified-citation.png" alt="RINGKAS public verified answer example for TPT DKI Jakarta Mei 2026 with page-level BPS citations" width="100%">
+</p>
+<p align="center"><sub><strong>Public Verified Example (No Login Required)</strong> — Claim-by-claim grounding to <em>Berita Resmi Statistik Provinsi DKI Jakarta Agustus 2026 — Halaman 109</em>.</sub></p>
+
+---
+
 ## Problem
 
 Official Indonesian statistical publications (BPS PDFs) combine multi-page hierarchical tables, merged headers, unit multipliers (e.g., thousands, percentages, index points), and narrative notes. Generic RAG pipelines frequently hallucinate figures, mix regional scopes (e.g., Kota vs. Kabupaten), confuse total vs. per-capita growth, or fail to abstain when a publication does not contain the requested data.
